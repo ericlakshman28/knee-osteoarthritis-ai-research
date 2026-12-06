@@ -1,6 +1,5 @@
 [README (5).md](https://github.com/user-attachments/files/35952441/README.5.md)
-# knee-osteoarthritis-ai-research
-msc final project
+
 # Explainable Deep Learning and Federated Learning for Knee Osteoarthritis Using Knee Radiographs
 
 MSc research project on deep-learning Kellgren–Lawrence (KL) grading of knee radiographs, evaluated under a

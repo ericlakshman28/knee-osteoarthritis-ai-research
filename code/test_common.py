@@ -1,4 +1,4 @@
-"""Tests for knee_oa_common.py: new code must match the original notebook code and known answers."""
+"""Tests for knee_oa_common.py:"""
 import sys, hashlib, re, tempfile, warnings
 from pathlib import Path
 import numpy as np, pandas as pd

@@ -1,5 +1,4 @@
-[README (5).md](https://github.com/user-attachments/files/35952441/README.5.md)
-
+[README (6).md](https://github.com/user-attachments/files/36124577/README.6.md)
 # Explainable Deep Learning and Federated Learning for Knee Osteoarthritis Using Knee Radiographs
 
 MSc research project on deep-learning Kellgren–Lawrence (KL) grading of knee radiographs, evaluated under a
@@ -7,6 +6,9 @@ MSc research project on deep-learning Kellgren–Lawrence (KL) grading of knee r
 confidence intervals, an independent external test set and a logged record of every deviation. The work was later
 linked to the official Osteoarthritis Initiative (OAI) records to check labels, progression, fairness and
 federated learning across the real OAI recruitment sites.
+
+**Live demo:** [huggingface.co/spaces/ericlakshman/knee-oa-kl-grading](https://huggingface.co/spaces/ericlakshman/knee-oa-kl-grading)  
+(The free Space sleeps when unused; the first visit may take a minute to wake it.)
 
 > **Research prototype only. Not a medical device. Not for diagnosis or treatment.**
 
@@ -103,6 +105,8 @@ Run the unit tests with `python -m pytest code/`.
 ---
 
 ## Application
+
+**Try it online:** https://huggingface.co/spaces/ericlakshman/knee-oa-kl-grading (no installation needed). To run it locally instead, follow the steps below.
 
 The Gradio app (`app/`) grades a single knee radiograph and shows:
 

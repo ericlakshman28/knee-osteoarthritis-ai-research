@@ -1,0 +1,119 @@
+{
+ "run_at": "2026-11-26T20:51:02",
+ "status": "exploratory, post-hoc (PROTOCOL.md section 9)",
+ "secure_aggregation": [
+  {
+   "round": 1,
+   "max_abs_diff_vs_plain_float64": 2.519252167987318e-15,
+   "max_abs_diff_vs_1D_float32": 5.960464477539063e-08,
+   "val_qwk_plain": 0.008938748575199273,
+   "val_qwk_secure": 0.008938748575199273,
+   "cosine_upload_vs_true_update": 0.0002942903830481158,
+   "signal_to_mask_ratio": 1.5627977683709617e-05,
+   "seconds": 81.03821444511414
+  },
+  {
+   "round": 2,
+   "max_abs_diff_vs_plain_float64": 3.0531133177191805e-15,
+   "max_abs_diff_vs_1D_float32": 2.9802322387695312e-08,
+   "val_qwk_plain": 0.19001531393568138,
+   "val_qwk_secure": 0.19001531393568138,
+   "cosine_upload_vs_true_update": -0.00011854441678893589,
+   "signal_to_mask_ratio": 1.5418810402478008e-05,
+   "seconds": 66.3843674659729
+  }
+ ],
+ "mask_std": 1.0,
+ "membership_inference": [
+  {
+   "model": "Central Swin-T, fold-0 model (seed 42)",
+   "auc": 0.5802600413908741,
+   "auc_lo": 0.5497352380022852,
+   "auc_hi": 0.6082960337167794,
+   "advantage": 0.12469733656174331,
+   "tpr_at_1pct_fpr": 0.012106537530266344,
+   "gap_logprob": 0.2280403971672058,
+   "n_members": 826,
+   "n_non": 826
+  },
+  {
+   "model": "Central Swin-T, matched reference",
+   "auc": 0.572338760267106,
+   "auc_lo": 0.5435629913746552,
+   "auc_hi": 0.602342489021303,
+   "advantage": 0.13317191283292984,
+   "tpr_at_1pct_fpr": 0.015738498789346248,
+   "gap_logprob": 0.26041096448898315,
+   "n_members": 826,
+   "n_non": 826
+  },
+  {
+   "model": "FedAvg, S2, seed 42",
+   "auc": 0.5401934114639824,
+   "auc_lo": 0.5085067914308816,
+   "auc_hi": 0.570381060975086,
+   "advantage": 0.06658595641646492,
+   "tpr_at_1pct_fpr": 0.012106537530266344,
+   "gap_logprob": 0.10885238647460938,
+   "n_members": 826,
+   "n_non": 826
+  },
+  {
+   "model": "FedAvg, S2, seed 43",
+   "auc": 0.5011007275647978,
+   "auc_lo": 0.4716380230701953,
+   "auc_hi": 0.5302598943455779,
+   "advantage": 0.02542372881355931,
+   "tpr_at_1pct_fpr": 0.004842615012106538,
+   "gap_logprob": 0.009015023708343506,
+   "n_members": 826,
+   "n_non": 826
+  },
+  {
+   "model": "FedAvg, S2, seed 44",
+   "auc": 0.510313274979627,
+   "auc_lo": 0.4808617356668286,
+   "auc_hi": 0.5387847433100527,
+   "advantage": 0.06295399515738498,
+   "tpr_at_1pct_fpr": 0.0036319612590799033,
+   "gap_logprob": 0.051959872245788574,
+   "n_members": 826,
+   "n_non": 826
+  },
+  {
+   "model": "RA-FL-bal, S2, seed 42",
+   "auc": 0.5333310859534851,
+   "auc_lo": 0.502706077608335,
+   "auc_hi": 0.5662532879936591,
+   "advantage": 0.06174334140435844,
+   "tpr_at_1pct_fpr": 0.006053268765133172,
+   "gap_logprob": 0.08566153049468994,
+   "n_members": 826,
+   "n_non": 826
+  },
+  {
+   "model": "RA-FL-bal, S2, seed 43",
+   "auc": 0.5097130779918977,
+   "auc_lo": 0.4803051103940641,
+   "auc_hi": 0.5406006588849481,
+   "advantage": 0.031476997578692545,
+   "tpr_at_1pct_fpr": 0.002421307506053269,
+   "gap_logprob": 0.03115105628967285,
+   "n_members": 826,
+   "n_non": 826
+  },
+  {
+   "model": "RA-FL-bal, S2, seed 44",
+   "auc": 0.5135839455000615,
+   "auc_lo": 0.4840057589258563,
+   "auc_hi": 0.5424295194369176,
+   "advantage": 0.05811138014527839,
+   "tpr_at_1pct_fpr": 0.006053268765133172,
+   "gap_logprob": 0.06125462055206299,
+   "n_members": 826,
+   "n_non": 826
+  }
+ ],
+ "n_members_per_model": 826,
+ "attack": "loss threshold (true-class log-probability), no flip TTA"
+}

@@ -1,0 +1,14 @@
+{
+  "rule": {
+    "side_frac": 1.0,
+    "center_y": 0.5,
+    "center_x": 0.5
+  },
+  "frozen_at": "2026-11-16T20:54:18",
+  "n_images_viewed": 60,
+  "note": "rule chosen over three 20-image contact sheets; grades and model outputs never shown",
+  "output_size": 224,
+  "archive_sha256": {
+    "Digital Knee X-ray Images.zip": "223715e6de9a28ef7655d118b05b65aee0e4599b9cfc04d3e500f9f68fbe9049"
+  }
+}

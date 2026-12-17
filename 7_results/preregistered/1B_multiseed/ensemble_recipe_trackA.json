@@ -1,0 +1,19 @@
+{
+  "members": [
+    "swin_t"
+  ],
+  "seeds": [
+    42,
+    43,
+    44
+  ],
+  "selection": "OOF QWK (pre-registered)",
+  "decoder": "argmax",
+  "oof_metrics": {
+    "qwk": 0.8403452305359586,
+    "KL1_recall": 0.4170141784820684,
+    "macro_f1": 0.7114982100121063,
+    "accuracy": 0.6929133858267716
+  },
+  "data_sig": "97a5689fef9becbb"
+}

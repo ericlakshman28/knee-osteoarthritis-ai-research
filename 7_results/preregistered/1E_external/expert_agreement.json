@@ -1,0 +1,22 @@
+{
+  "n": 1575,
+  "exact_agreement": 0.9936507936507937,
+  "qwk": 0.9983240512374248,
+  "qwk_ci": [
+    0.9972543129451489,
+    0.9993098189010942
+  ],
+  "within_1": 1.0,
+  "KL1_both_given_either": 0.9790794979079498,
+  "agreement_subset_by_grade": {
+    "0": 471,
+    "1": 468,
+    "2": 219,
+    "3": 201,
+    "4": 206
+  },
+  "ci_level": "image (patient IDs not available)",
+  "archive_sha256": {
+    "Digital Knee X-ray Images.zip": "223715e6de9a28ef7655d118b05b65aee0e4599b9cfc04d3e500f9f68fbe9049"
+  }
+}

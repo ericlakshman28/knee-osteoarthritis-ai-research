@@ -1,0 +1,136 @@
+{
+ "run_at": "2026-11-26T21:32:40",
+ "status": "exploratory, post-hoc (PROTOCOL.md section 9)",
+ "design": {
+  "sizes": [
+   25,
+   50,
+   100,
+   200
+  ],
+  "repeats": 5,
+  "epochs": 15,
+  "lr_backbone": 1e-05,
+  "head_mult": 5,
+  "batch": 16,
+  "networks": [
+   "cv/swin_t/fold0.pt",
+   "cv/swin_t_s43/fold0.pt",
+   "cv/swin_t_s44/fold0.pt"
+  ]
+ },
+ "summary": [
+  {
+   "n": 25,
+   "method": "Fine-tuned (3-net)",
+   "qwk": 0.7187540092175013,
+   "KL1_recall": 0.1701368523183496,
+   "accuracy": 0.4070359281437126
+  },
+  {
+   "n": 25,
+   "method": "No adaptation (3-net)",
+   "qwk": 0.6376888928968805,
+   "KL1_recall": 0.10710954521737318,
+   "accuracy": 0.3423652694610778
+  },
+  {
+   "n": 25,
+   "method": "Refitted cut-points (3-net)",
+   "qwk": 0.7480821028762453,
+   "KL1_recall": 0.44566447155012223,
+   "accuracy": 0.4523952095808383
+  },
+  {
+   "n": 25,
+   "method": "Refitted cut-points (full 15-net, reference)",
+   "qwk": 0.7357889679758093,
+   "KL1_recall": 0.41958096372026993,
+   "accuracy": 0.4362275449101796
+  },
+  {
+   "n": 50,
+   "method": "Fine-tuned (3-net)",
+   "qwk": 0.7698187643409806,
+   "KL1_recall": 0.3962845569162614,
+   "accuracy": 0.4823798627002288
+  },
+  {
+   "n": 50,
+   "method": "No adaptation (3-net)",
+   "qwk": 0.6367002515181277,
+   "KL1_recall": 0.10789021730418122,
+   "accuracy": 0.341113653699466
+  },
+  {
+   "n": 50,
+   "method": "Refitted cut-points (3-net)",
+   "qwk": 0.7556870522745904,
+   "KL1_recall": 0.33967725335345844,
+   "accuracy": 0.448512585812357
+  },
+  {
+   "n": 50,
+   "method": "Refitted cut-points (full 15-net, reference)",
+   "qwk": 0.771995663171079,
+   "KL1_recall": 0.5031198213561792,
+   "accuracy": 0.4720061022120519
+  },
+  {
+   "n": 100,
+   "method": "Fine-tuned (3-net)",
+   "qwk": 0.8198113025810642,
+   "KL1_recall": 0.4819751412900416,
+   "accuracy": 0.573513084853291
+  },
+  {
+   "n": 100,
+   "method": "No adaptation (3-net)",
+   "qwk": 0.6378789671471129,
+   "KL1_recall": 0.10893815355995677,
+   "accuracy": 0.34242664551942903
+  },
+  {
+   "n": 100,
+   "method": "Refitted cut-points (3-net)",
+   "qwk": 0.7714100671822939,
+   "KL1_recall": 0.2739086908915952,
+   "accuracy": 0.46264869151467086
+  },
+  {
+   "n": 100,
+   "method": "Refitted cut-points (full 15-net, reference)",
+   "qwk": 0.7848105976968948,
+   "KL1_recall": 0.2144776489017302,
+   "accuracy": 0.47375099127676445
+  },
+  {
+   "n": 200,
+   "method": "Fine-tuned (3-net)",
+   "qwk": 0.8501352614362645,
+   "KL1_recall": 0.5571336007400645,
+   "accuracy": 0.661498708010336
+  },
+  {
+   "n": 200,
+   "method": "No adaptation (3-net)",
+   "qwk": 0.640473238275886,
+   "KL1_recall": 0.10780075259883934,
+   "accuracy": 0.34298018949181736
+  },
+  {
+   "n": 200,
+   "method": "Refitted cut-points (3-net)",
+   "qwk": 0.7698427488943411,
+   "KL1_recall": 0.4819225342229435,
+   "accuracy": 0.46115417743324716
+  },
+  {
+   "n": 200,
+   "method": "Refitted cut-points (full 15-net, reference)",
+   "qwk": 0.7761269169109621,
+   "KL1_recall": 0.46982652943896985,
+   "accuracy": 0.47872523686477175
+  }
+ ]
+}

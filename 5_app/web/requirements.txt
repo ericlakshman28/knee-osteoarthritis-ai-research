@@ -1,0 +1,9 @@
+torch>=2.1
+torchvision>=0.16
+gradio>=5.0,<6.0
+numpy
+pandas
+pillow
+matplotlib
+transformers>=4.40
+huggingface_hub>=0.33

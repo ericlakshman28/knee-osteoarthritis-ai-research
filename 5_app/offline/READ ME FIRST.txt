@@ -1,0 +1,31 @@
+KNEE OA GRADER - OFFLINE VERSION
+Research prototype only. Not a medical device and not for clinical decisions.
+
+WHAT IT IS
+The same app as the Hugging Face Space (the same 10 grading networks, heatmap, prediction sets and PDF
+report), running on this computer. After the first run it needs no internet, so X-rays never leave the
+computer.
+
+YOU NEED
+- Python 3.10 or newer (https://www.python.org/downloads/). On Windows, tick "Add python.exe to PATH".
+- About 3 GB of free space.
+- Internet for the FIRST run only.
+
+START IT
+- Mac: double-click "Start (Mac).command". The first time, macOS may block it: right-click it > Open > Open.
+  (If that fails: open Terminal, type   bash   and a space, drag the file into the window, press Enter.)
+- Windows: double-click "Start (Windows).bat". If Windows warns you, click More info > Run anyway.
+
+The first run installs the packages and downloads the app and models (about 10-15 minutes in total).
+After that it starts in about a minute in its own desktop window: no browser and no web page.
+Open an X-ray, press Analyse, and see the grade, the heatmap and the PDF report. Close the window to stop the app.
+(Optional: "python run_offline.py --web" opens the web version of the app instead.)
+
+CHECK IT IS REALLY OFFLINE
+After the first run, switch off Wi-Fi, start the app again, and grade an X-ray. Everything works except
+"Ask the AI", which needs an online language model; the app shows its built-in explanation instead.
+
+PRIVACY AND SHARING
+- The app only listens on this computer (127.0.0.1); other devices on the network cannot open it.
+- This folder will contain the model weights after the first run. Do not upload it to GitHub or share it
+  publicly; share it privately if needed.

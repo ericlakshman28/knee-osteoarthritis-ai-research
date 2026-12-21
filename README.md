@@ -1,6 +1,6 @@
 # When Accuracy Hides Early Disease: code and supporting material
 
-Eric Lakshman Kamalendran (250733547), MSc Artificial Intelligence, Queen Mary University of London
+Eric Lakshman Kamalendran, MSc Artificial Intelligence, Queen Mary University of London
 Supervisor: Dr Saeid Pourroostaei Ardakani
 
 This folder holds the code behind the write-up. It contains **code only**: no X-ray images, no dataset files, no OAI records and no trained model weights (see "What is not included").
